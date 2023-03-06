@@ -13,6 +13,8 @@ This dataset contains different videos that can be used in our project.
 * `noise`: (boolean) Whether a video contains only the game, or extra noise (e.g., overlay).
 * `notes`: Extra notes and informations.
 
+Link to a CSV version: [here](https://docs.google.com/spreadsheets/d/1xwZug04xPHrWkTL5XfPwmdRa0SjOGeE8zFy4DikrUY0/edit#gid=209117636).
+
 |link_video                                 |fit_for_model|n_videos|first_upload_year|gameplay_type|complete_run|channel                                 |channel_link                                            |in_playlist|link_playlist                                                           |noise|notes                                                                 |
 |-------------------------------------------|-------------|--------|-----------------|-------------|------------|----------------------------------------|--------------------------------------------------------|-----------|------------------------------------------------------------------------|-----|----------------------------------------------------------------------|
 |https://www.youtube.com/watch?v=rLl9XBg7wSs|FALSE        |1       |2014             |             |TRUE        |Pii89                                   |https://www.youtube.com/c/Pii89                         |FALSE      |                                                                        |FALSE|                                                                      |
