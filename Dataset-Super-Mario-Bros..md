@@ -10,7 +10,7 @@ This dataset contains different videos that can be used in our project.
 * channel_link: (string, url) Link to the channel.
 * in_playlist: (boolean) Whether the video is within a playlist or not.
 * link_playlist: (string, url) Link to the playlist if available. Default to FALSE.
-* noise: (boolean) ???.
+* noise: (boolean) Whether a video contains only the game, or extra noise (e.g., overlay).
 * notes: Extra notes and informations.
 
 |link_video                                 |fit_for_model|n_videos|first_upload_year|gameplay_type|complete_run|channel                                 |channel_link                                            |in_playlist|link_playlist                                                           |noise|notes                                                                 |
