@@ -1,17 +1,17 @@
 This dataset contains different videos that can be used in our project.
 
-* link_video: (string, URL) Link to the (first) video for the run.
-* fit_for_model: (boolean) ???. Default to FALSE.
-* n_videos: (integer) Number of videos if within a paylist. Default to 1.
-* first_upload_year: (integer, year) Year of first upload.
-* gameplay_type: (string) What kind of gameplay is expected, e.g., speedrun.
-* complete_run: (boolean) A run is considered complete when you can see the end meeting between Mario and Peach in the preview in the video.
-* channel: (string) Title of the channel.
-* channel_link: (string, url) Link to the channel.
-* in_playlist: (boolean) Whether the video is within a playlist or not.
-* link_playlist: (string, url) Link to the playlist if available. Default to FALSE.
-* noise: (boolean) Whether a video contains only the game, or extra noise (e.g., overlay).
-* notes: Extra notes and informations.
+* `link_video`: (string, URL) Link to the (first) video for the run.
+* `fit_for_model`: (boolean) ???. Default to FALSE.
+* `n_videos`: (integer) Number of videos if within a paylist. Default to 1.
+* `first_upload_year`: (integer, year) Year of first upload.
+* `gameplay_type`: (string) What kind of gameplay is expected, e.g., speedrun.
+* `complete_run`: (boolean) A run is considered complete when you can see the end meeting between Mario and Peach in the preview in the video.
+* `channel`: (string) Title of the channel.
+* `channel_link`: (string, url) Link to the channel.
+* `in_playlist`: (boolean) Whether the video is within a playlist or not.
+* `link_playlist`: (string, url) Link to the playlist if available. Default to FALSE.
+* `noise`: (boolean) Whether a video contains only the game, or extra noise (e.g., overlay).
+* `notes`: Extra notes and informations.
 
 |link_video                                 |fit_for_model|n_videos|first_upload_year|gameplay_type|complete_run|channel                                 |channel_link                                            |in_playlist|link_playlist                                                           |noise|notes                                                                 |
 |-------------------------------------------|-------------|--------|-----------------|-------------|------------|----------------------------------------|--------------------------------------------------------|-----------|------------------------------------------------------------------------|-----|----------------------------------------------------------------------|
