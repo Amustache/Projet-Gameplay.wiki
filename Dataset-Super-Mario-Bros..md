@@ -1,7 +1,7 @@
 This dataset contains different videos that can be used in our project.
 
 * `link_video`: (string, URL) Link to the (first) video for the run.
-* `fit_for_model`: (boolean) ???. Default to FALSE.
+* `fit_for_model`: (boolean) Not used, can be ignored.
 * `n_videos`: (integer) Number of videos for the entire run.
 * `first_upload_year`: (integer, year) Year of first upload.
 * `gameplay_type`: (string) What kind of gameplay is expected, e.g., speedrun.
