@@ -2,10 +2,10 @@ This dataset contains different videos that can be used in our project.
 
 * `link_video`: (string, URL) Link to the (first) video for the run.
 * `fit_for_model`: (boolean) ???. Default to FALSE.
-* `n_videos`: (integer) Number of videos if within a paylist. Default to 1.
+* `n_videos`: (integer) Number of videos for the entire run.
 * `first_upload_year`: (integer, year) Year of first upload.
 * `gameplay_type`: (string) What kind of gameplay is expected, e.g., speedrun.
-* `complete_run`: (boolean) A run is considered complete when you can see the end meeting between Mario and Peach in the preview in the video.
+* `complete_run`: (boolean) Has the player reached Peach.
 * `channel`: (string) Title of the channel.
 * `channel_link`: (string, url) Link to the channel.
 * `in_playlist`: (boolean) Whether the video is within a playlist or not.
