@@ -2,13 +2,13 @@ This dataset contains different videos that can be used in our project.
 
 * `link_video_end_tutorial`: (string, URL) Link to the video where the tutorial ends.
 * `timestamp_end_tutorial`: (integer, seconds) When in the video does the tutorial ends.
-* `n_videos`: (integer) Number of videos if within a paylist. Default to 1.
+* `n_videos`: (integer) Number of videos to complete the run. May be innacurate if tips&tricks videos that we didn't notice are in the playlist.
 * `first_upload_year`: (integer, year) Year of first upload.
 * `gameplay_type`: (string) What kind of gameplay is expected, e.g., speedrun. For now, "casual", "100%", "speedrun_any%" or "speedrun_100%".
-* `complete_run`: (boolean) Is the video from a complete run.
+* `complete_run`: (boolean) Is the video from a complete run, i.e. has the player beaten Ganon.
 * `end_run`: (string, URL) Link to the video where the run ends.
 * `all_shrines`: (boolean) All the shrines completed.
-* `DLC`: (boolean) ???.
+* `DLC`: (boolean) Does the player use DLCs before beating Ganon.
 * `channel`: (string) Title of the channel.
 * `channel_link`: (string, url) Link to the channel.
 * `in_playlist`: (boolean) Whether the video is within a playlist or not.
@@ -18,8 +18,8 @@ This dataset contains different videos that can be used in our project.
 * `platform`: (string) From where the video is coming from.
 * `master_mode`: (boolean) Difficulty mode: Normal = False, Expert/Master = True
 * `run_only`: (boolean) Does the playlist contain only the run or other elements, e.g., tips/reacts.
-* `gameplay_length`: ???.
-* `first_playthrough`: (boolean)
+* `gameplay_length`: Can be skipped.
+* `first_playthrough`: (boolean) Is it the player's first playthrough.
 * `author_experience`: (string) "experienced gamer", "normal gamer",  "beginner gamer", "non nintendo", "non zelda".
 * `author_obj`: (string) "entertainment", "walkthrough", "personal enjoyment", "longplay".
 * `author_type`: (string) "streamer", "uploader".
